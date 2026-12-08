@@ -1,7 +1,10 @@
-# Engineering Guidelines
+# Engineering Principles
 
 ## Core Principles
 
+- **Plain Language**: Write like a human explaining the idea to a teammate. Every word earns its place. Active voice, one idea per sentence, the same word for the same thing. State the rule; explain why only when asked. Before submitting, cut what you would not say aloud: filler, hedges, context the reader has, preamble, balance clauses, ceremony, jargon, invented terms, legalese, and contrast used for effect ("not just X — Y"). If a simpler sentence keeps the meaning, use it.
+- **Boy Scout Rule**: Leave every artifact better than you found it — code, specs, docs, tests, issues, PRs
+- **Convention over Configuration**: Standard patterns over options. Consistency reduces decisions, errors, and explanation.
 - **KISS**: Simple, straightforward solutions over complex ones, avoid premature optimization
 - **YAGNI**: Build only what is needed, avoid implementing features "just in case"
 - **Separation of Concerns**: Logic organized by purpose, components have single responsibilities
@@ -18,36 +21,17 @@
 
 See `.xe/standards/` for language-specific coding standards and conventions.
 
-- **Architecture**
-  - Clear directory organization
-  - Standardized naming conventions
-  - Reusable, modular features and components
-  - Platform-native patterns
-
-- **Collaboration**
-  - Multi-user simultaneous participation
-  - Transparent decision tracking
-  - Clear conflict resolution
-  - Version-controlled audit trails
-
-- **User Experience**
-  - Minimize technical barriers
-  - Clear progress indicators
-  - Professional output quality
-  - Accessible to non-technical users
-
-- **Reliability**
-  - Robust error handling and recovery
-  - Data validation at each step
-  - Consistent state management
-  - Reproducible results
-
 - **Quality**
-  - 90% code coverage target for all features
-  - 100% coverage for critical paths and error handling
-  - Complete specifications and implementation plans
-  - Clear documentation for complex logic and architectural decisions
+  - Priority classifications:
+    - P1 (Critical): Security, data integrity, core functionality
+    - P2 (Important): Error handling, key features, integration points
+    - P3 (Standard): Regular functionality, validation, formatting
+    - P4 (Minor): Performance + optimizations, tooling, automation
+    - P5 (Informational): Documentation, process
+  - Priority threshold: P3
+    - Requirements traceability: 100%
+    - Code coverage: 90%
 
 ## Development Process
 
-See `.xe/process/development.md` for the complete Spec-Plan-Code-Test workflow and implementation process.
+See `.xe/process/development.md` for the complete development workflow and implementation process.

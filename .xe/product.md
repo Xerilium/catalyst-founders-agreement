@@ -1,33 +1,58 @@
-# Catalyst Founders Agreement Template
+# Product Vision
 
-## System Overview
+## Purpose
 
-GitHub template repository that automates the process of creating a structured founders agreements through guided collaboration and sign-off.
+Catalyst Founders Agreement is a GitHub template that guides early-stage founders through writing, negotiating, and finalizing a founders agreement entirely in GitHub. Founders work section by section in issues and pull requests, then export a legal-ready document. It is not a legal service or a replacement for legal counsel; it gives lawyers a structured starting point.
 
-The workflow encompasses four key phases:
+## Product Strategy
 
-1. **Initialization**: Project setup and founder onboarding
-2. **Configuration**: Customization based on startup type, industry, and founder preferences
-3. **Section-by-section drafting**: Guided completion of agreement components
-4. **Finalization**: Review cycles, approvals, and export to legal-ready formats
+1. Prove one founder team can finish an agreement end to end (POC)
+2. Make each section easy for non-technical founders (Mainstream)
+3. Add AI guidance for options, trade-offs, and validation (Innovation)
+4. Support startup types and industries by configuration (Platform)
+5. Export to standard legal document formats (Enterprise)
+6. Reach more founders and markets (Scale)
 
-## Technical Requirements
+## Design Principles
 
-- GitHub template repository structure with reusable workflows
-- Dynamic workflow generation based on startup type and preferences
-- Version-controlled collaboration via issues and PRs
-- AI assistance integration for content suggestions and validation
-- Export capabilities to standard document formats
+- **Founders decide: AI suggests, humans agree**
+  Rationale: Every clause needs consensus from all founders. AI never decides content.
+- **GitHub native: Collaborate where the work is**
+  Rationale: Issues, PRs, and reviews give a clear audit trail. No extra tools for founders to learn.
+- **Plain for non-technical users: Hide the tooling**
+  Rationale: Founders are not engineers. Guide them step by step.
+- **Configuration over code: One template, many startups**
+  Rationale: Startup type and preferences drive content. Do not fork the template.
 
-## Success Metrics
+## Personas
 
-- Template successfully instantiated and customized per startup
-- 100% agreement sections completed with founder consensus
-- Clean export to professional document formats
+**Founder**: Co-owns the startup and needs to agree on terms with co-founders.
 
-## Non-Goals
+**Founder Lead**: Founder who instantiates the template and drives the process.
 
-This is **not** a legal service, binding document generator, or replacement for professional legal counsel. The output serves as a structured foundation for legal review and formal incorporation processes.
+**Legal Reviewer**: Lawyer who reviews the exported agreement before signing.
+
+## Scenarios
+
+### FR:setup: Set up the agreement
+
+Founder Lead needs to create a repository from the template and invite co-founders so that everyone can collaborate.
+
+### FR:configure: Configure for the startup
+
+Founder Lead needs to choose startup type, industry, and preferences so that the agreement fits the startup.
+
+### FR:draft: Draft each section
+
+Founder needs to complete agreement sections with guided options so that every founder understands and agrees on each term.
+
+### FR:review: Review and approve
+
+Founder needs to review and approve each section so that the agreement reflects consensus.
+
+### FR:export: Export for legal review
+
+Legal Reviewer needs the finished agreement in a standard document format so that they can review and finalize it.
 
 ## Team
 
@@ -39,4 +64,5 @@ This is **not** a legal service, binding document generator, or replacement for 
 
 **AI Reviewers:**
 
-- GitHub Copilot (copilot-swe-agent)
+- Claude Code
+- GitHub Copilot
