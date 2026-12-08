@@ -20,6 +20,10 @@ The Catalyst Founders Agreement guides early-stage founders through creating, ne
 - GitHub account for each founder
 - Basic familiarity with GitHub collaboration (issues, pull requests)
 
+## 🔌 AI Plugin Trust
+
+`.claude/settings.json` registers the `xerilium/ai-plugins` marketplace and enables the Catalyst plugin. Claude Code asks each contributor to trust the repository folder before it loads. Plugin updates come from the marketplace; the project pins the Catalyst version in `package.json`, and the plugin refuses to run when it is older than that pin. To opt out, set `"catalyst@xerilium": false` in `.claude/settings.local.json`.
+
 ## ⚖️ Important Legal Notice
 
 This template creates a structured foundation for legal review. **Always consult qualified legal counsel** before finalizing any founders agreement. This is not legal advice or a replacement for professional legal services.
