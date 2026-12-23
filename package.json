@@ -1,0 +1,8 @@
+{
+  "name": "catalyst-founders-agreement",
+  "private": true,
+  "packageManager": "pnpm@11.0.8",
+  "devDependencies": {
+    "@xerilium/catalyst": "^0.4.2"
+  }
+}
